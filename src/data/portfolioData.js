@@ -12,10 +12,10 @@ export const portfolioData = {
     valueProposition:
       'Computer Science student crafting reliable REST APIs with Spring Boot & Django and clean, responsive interfaces with React & Vite.',
     bio: 'B.Tech Computer Science & Engineering student at Andhra Loyola Institute of Engineering and Technology (ALIET), Vijayawada (Diploma in CSE, 2026). Focused on Java, Spring Boot, Python, React, and Data Structures & Algorithms. Passionate about building practical web platforms and teaching Java programming in Telugu.',
-    email: '[YOUR_EMAIL]',
+    email: 'dhanunjayyadla00@gmail.com',
     github: 'https://github.com/Dhanunjay8055',
-    linkedin: '[YOUR_LINKEDIN_URL]',
-    youtube: '[YOUR_YOUTUBE_URL]',
+    linkedin: 'https://www.linkedin.com/in/dhananjay-yadla-322a14323/',
+    youtube: 'https://www.youtube.com/@buildwithdhanunjay',
     resumeUrl: '/resume.pdf',
     formspreeEndpoint: '',
   },
