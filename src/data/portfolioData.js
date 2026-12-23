@@ -5,10 +5,10 @@ export const portfolioData = {
   },
   personal: {
     name: 'Yadla Dhananjay',
-    role: 'Java & Python Full-Stack Developer (Fresher)',
+    role: 'Java Full-Stack Developer (Fresher)',
     location: 'Vijayawada, Andhra Pradesh, India',
     statusBadge: 'Open to Full-Stack & Backend Internships / Fresher Roles',
-    headline: 'Java & Python Full-Stack Developer | Building Scalable Web Apps & Backend Systems',
+    headline: 'Java Full-Stack Developer | Building Scalable Web Apps & Backend Systems',
     valueProposition:
       'Computer Science student crafting reliable REST APIs with Spring Boot & Django and clean, responsive interfaces with React & Vite.',
     bio: 'B.Tech Computer Science & Engineering student at Andhra Loyola Institute of Engineering and Technology (ALIET), Vijayawada (Diploma in CSE, 2026). Focused on Java, Spring Boot, Python, React, and Data Structures & Algorithms. Passionate about building practical web platforms and teaching Java programming in Telugu.',
