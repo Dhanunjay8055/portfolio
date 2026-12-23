@@ -23,7 +23,7 @@ export default function Footer() {
             </span>
           </a>
           <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
-            &copy; {currentYear} {personal.name}. Built with React, Vite &amp; Tailwind CSS.
+            &copy; {currentYear} {personal.name}.
           </p>
         </div>
 
